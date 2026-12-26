@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mo PC Store | لاب توب وقطع كمبيوتر</title>
+  <meta name="description" content="متجر Mo PC Store لبيع اللاب توب وقطع الكمبيوتر: كروت شاشة، معالجات، رامات، هاردات وملحقات. اطلب عبر واتساب.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="is-home">
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11h10.2L20 7H6.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="19.5" r="1.6" fill="currentColor"/><circle cx="17" cy="19.5" r="1.6" fill="currentColor"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+      <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 7h12M8 12h12M8 17h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="4" cy="7" r="1.2" fill="currentColor"/><circle cx="4" cy="12" r="1.2" fill="currentColor"/><circle cx="4" cy="17" r="1.2" fill="currentColor"/></symbol>
+      <symbol id="i-wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16.04 3C9.4 3 4 8.38 4 15.02c0 2.12.55 4.18 1.6 6L4 29l8.17-1.57a12.03 12.03 0 0 0 3.87.63h.01C22.68 28.06 28 22.68 28 16.04 28 9.38 22.68 3 16.04 3zm0 22.1c-1.2 0-2.38-.32-3.4-.93l-.24-.15-4.85.93.99-4.73-.16-.25a9.07 9.07 0 0 1-1.4-4.84c0-5 4.07-9.07 9.08-9.07 5 0 9.07 4.07 9.07 9.08 0 5-4.07 9.96-9.09 9.96zm5-6.8c-.27-.14-1.62-.8-1.87-.89-.25-.09-.43-.14-.62.14-.18.27-.7.89-.86 1.07-.16.18-.32.2-.6.07-.27-.14-1.15-.42-2.2-1.35-.81-.72-1.36-1.62-1.52-1.89-.16-.27-.02-.42.12-.56.12-.12.27-.32.4-.48.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.48-.07-.14-.62-1.49-.85-2.04-.22-.54-.45-.46-.62-.47h-.53c-.18 0-.48.07-.73.34-.25.27-.96.94-.96 2.29 0 1.35.98 2.65 1.12 2.83.14.18 1.93 2.95 4.68 4.13.65.28 1.16.45 1.56.58.66.21 1.25.18 1.72.11.52-.08 1.62-.66 1.85-1.3.23-.64.23-1.19.16-1.3-.07-.12-.25-.18-.52-.32z"/></symbol>
+    </defs>
+  </svg>
+
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="brand" href="#home" aria-label="Mo PC Store">
+        <span class="brand-ico">
+          <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+            <rect x="4" y="5" width="24" height="16" rx="3" fill="none" stroke="url(#gLogo)" stroke-width="2"/>
+            <path d="M12 27h8M16 21v6" stroke="url(#gLogo)" stroke-width="2" stroke-linecap="round"/>
+            <rect x="8.5" y="9" width="15" height="8" rx="1.5" fill="none" stroke="#a855f7" stroke-width="1.5"/>
+            <defs><linearGradient id="gLogo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00d2ff"/><stop offset="1" stop-color="#c04cff"/></linearGradient></defs>
+          </svg>
+        </span>
+        <span class="brand-txt"><b>Mo PC Store</b><small>PC Gaming</small></span>
+      </a>
+
+      <nav class="nav" aria-label="القائمة">
+        <a href="#products" data-nav="products">المنتجات</a>
+        <a href="#how" data-nav="how">إزاي تطلب</a>
+        <a href="#contact" data-nav="contact">تواصل معانا</a>
+      </nav>
+
+      <button class="cart-btn" id="openCart" aria-label="فتح السلة">
+        <span class="cart-ico"><svg width="22" height="22" aria-hidden="true"><use href="#i-cart"/></svg><b class="badge" id="cartCount">0</b></span>
+        <span>السلة</span>
+      </button>
+
+      <label class="search-box">
+        <svg width="18" height="18" aria-hidden="true"><use href="#i-search"/></svg>
+        <input type="search" id="search" placeholder="ابحث عن منتج..." aria-label="ابحث عن منتج">
+      </label>
+    </div>
+  </header>
+
+  <div class="chipbar">
+    <div class="wrap chips" id="chips" role="tablist" aria-label="الأقسام"></div>
+  </div>
+
+  <main>
+    <!-- الصفحة الرئيسية -->
+    <div id="view-home">
+      <section class="hero">
+        <svg class="hero-deco" viewBox="0 0 260 300" aria-hidden="true">
+          <g fill="none" stroke-width="2">
+            <polygon points="70,70 110,48 150,70 150,114 110,136 70,114" stroke="#a855f7" opacity=".7"/>
+            <polygon points="30,150 70,128 110,150 110,194 70,216 30,194" stroke="#00d2ff" opacity=".7"/>
+            <polygon points="150,170 190,148 230,170 230,214 190,236 150,214" stroke="#a855f7" opacity=".55"/>
+            <polygon points="70,210 110,188 150,210 150,254 110,276 70,254" stroke="#a855f7" opacity=".6"/>
+            <polygon points="55,172 70,164 85,172 85,190 70,198 55,190" stroke="#00d2ff" opacity=".9"/>
+          </g>
+        </svg>
+        <svg class="hero-lines" viewBox="0 0 320 220" aria-hidden="true">
+          <g fill="none" stroke="#2a4a6d" stroke-width="1.5" stroke-linecap="round">
+            <path d="M0 40h90l20 20h70"/><path d="M0 80h50l22 22h100"/><path d="M0 120h120l18 18h90"/>
+            <path d="M0 160h70l16 16h60"/>
+          </g>
+          <g fill="#00d2ff" opacity=".6"><circle cx="180" cy="60" r="3"/><circle cx="172" cy="102" r="3"/><circle cx="228" cy="138" r="3"/></g>
+        </svg>
+
+        <div class="wrap hero-in">
+          <div class="hero-text">
+            <h1>اللاب توب وقطع الكمبيوتر اللي محتاجها، بسعر مكتوب قدامك</h1>
+            <p>ضيف اللي عايزه في السلة، راجع الطلب، وابعته لنا على واتساب. بنرد عليك نأكد التوفر والتوصيل.</p>
+            <div class="hero-actions">
+              <a class="btn btn-amber" href="#products">شوف المنتجات</a>
+              <a class="btn btn-neon" href="#how">إزاي تطلب</a>
+            </div>
+          </div>
+          <svg class="chip-art" viewBox="0 0 640 520" role="img" aria-label="معالج متوهج" data-core="330,276,62">
+  <defs>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glowBig" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="7"/></filter>
+    <linearGradient id="gTrace" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="640" y2="0">
+      <stop offset="0" stop-color="#00d2ff"/><stop offset=".5" stop-color="#6d7cff"/><stop offset="1" stop-color="#c04cff"/>
+    </linearGradient>
+    <linearGradient id="gNeon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00d2ff"/><stop offset=".55" stop-color="#7c5cff"/><stop offset="1" stop-color="#ff6bfc"/></linearGradient>
+    <linearGradient id="gBoard" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1a3d"/><stop offset="1" stop-color="#241a5a"/></linearGradient>
+    <linearGradient id="gPkg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17275a"/><stop offset="1" stop-color="#2d2077"/></linearGradient>
+    <linearGradient id="gSpread" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14224f"/><stop offset=".6" stop-color="#2a2a80"/><stop offset="1" stop-color="#5a2f8c"/></linearGradient>
+    <radialGradient id="gCore" cx=".5" cy=".5" r=".6"><stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#8ff3ff"/><stop offset="1" stop-color="#4a5bff"/></radialGradient>
+    <radialGradient id="gHalo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#6d4bff" stop-opacity=".55"/><stop offset=".55" stop-color="#2a56d6" stop-opacity=".22"/><stop offset="1" stop-color="#0b0f19" stop-opacity="0"/></radialGradient>
+  </defs>
+
+  <ellipse cx="330" cy="318" rx="330" ry="215" fill="url(#gHalo)"/>
+  <g><circle cx="211" cy="85" r="1" fill="#00d2ff" opacity="0.7"/><circle cx="68" cy="298" r="1" fill="#ff6bfc" opacity="0.35"/><circle cx="279" cy="45" r="1.8" fill="#00d2ff" opacity="0.5"/><circle cx="47" cy="290" r="1.8" fill="#ff6bfc" opacity="0.7"/><circle cx="371" cy="41" r="1" fill="#ffffff" opacity="0.35"/><circle cx="39" cy="435" r="1.3" fill="#fbbf24" opacity="0.35"/><circle cx="74" cy="293" r="1.3" fill="#ff6bfc" opacity="0.35"/><circle cx="350" cy="41" r="1.8" fill="#00d2ff" opacity="0.35"/><circle cx="583" cy="189" r="1" fill="#ff6bfc" opacity="0.7"/><circle cx="493" cy="51" r="1.8" fill="#fbbf24" opacity="0.5"/><circle cx="553" cy="371" r="1.8" fill="#fbbf24" opacity="0.35"/><circle cx="83" cy="217" r="1" fill="#fbbf24" opacity="0.5"/><circle cx="271" cy="486" r="1.8" fill="#00d2ff" opacity="0.7"/><circle cx="221" cy="183" r="1.8" fill="#ffffff" opacity="0.5"/><circle cx="53" cy="56" r="1.3" fill="#fbbf24" opacity="0.7"/><circle cx="422" cy="40" r="1.8" fill="#fbbf24" opacity="0.7"/><circle cx="626" cy="417" r="1.8" fill="#fbbf24" opacity="0.5"/><circle cx="560" cy="182" r="1.3" fill="#ffffff" opacity="0.35"/><circle cx="145" cy="152" r="1.3" fill="#ff6bfc" opacity="0.5"/><circle cx="578" cy="256" r="1.3" fill="#ff6bfc" opacity="0.5"/><circle cx="351" cy="447" r="1.8" fill="#ffffff" opacity="0.5"/><circle cx="448" cy="498" r="1" fill="#ffffff" opacity="0.35"/><circle cx="61" cy="85" r="1" fill="#ff6bfc" opacity="0.5"/><circle cx="525" cy="100" r="1" fill="#fbbf24" opacity="0.35"/><circle cx="361" cy="482" r="1.3" fill="#00d2ff" opacity="0.7"/><circle cx="257" cy="61" r="1" fill="#ffffff" opacity="0.35"/></g>
+
+  <g fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".6"><path class="trace" data-c="purple" d="M 450 295 H 520 L 548 267 H 632" stroke="url(#gTrace)"/><path class="trace" data-c="purple" d="M 450 310 H 560 L 582 332 H 632" stroke="url(#gTrace)"/><path class="trace" data-c="purple" d="M 440 325 H 500 L 530 355 H 590 L 614 379 H 632" stroke="url(#gTrace)"/><path class="trace" data-c="purple" d="M 455 282 L 485 252 H 545 L 575 222 H 632" stroke="url(#gTrace)"/><path class="trace" data-c="amber" d="M 430 340 L 460 370 H 548 L 574 396 H 632" stroke="#f59e0b"/><path class="trace" data-c="cyan" d="M 210 295 H 140 L 112 267 H 8" stroke="url(#gTrace)"/><path class="trace" data-c="cyan" d="M 210 310 H 100 L 78 332 H 8" stroke="url(#gTrace)"/><path class="trace" data-c="cyan" d="M 220 325 H 160 L 130 355 H 70 L 46 379 H 8" stroke="url(#gTrace)"/><path class="trace" data-c="cyan" d="M 205 282 L 175 252 H 115 L 85 222 H 8" stroke="url(#gTrace)"/><path class="trace" data-c="cyan" d="M 230 340 L 200 370 H 112 L 86 396 H 8" stroke="url(#gTrace)"/><path class="trace" data-c="cyan" d="M 300 235 L 270 205 V 120 L 290 100 V 30" stroke="url(#gTrace)"/><path class="trace" data-c="purple" d="M 360 235 L 390 205 V 110 L 370 90 V 24" stroke="url(#gTrace)"/><path class="trace" data-c="purple" d="M 330 225 V 60" stroke="url(#gTrace)"/><path class="trace" data-c="cyan" d="M 316 248 L 240 172 H 200 L 175 147 V 60" stroke="url(#gTrace)"/><path class="trace" data-c="amber" d="M 344 248 L 420 172 H 460 L 485 147 V 60" stroke="#f59e0b"/><path class="trace" data-c="cyan" d="M 300 385 L 272 413 V 470 L 292 490 V 512" stroke="url(#gTrace)"/><path class="trace" data-c="purple" d="M 360 385 L 388 413 V 465 L 368 485 V 512" stroke="url(#gTrace)"/><path class="trace" data-c="purple" d="M 330 395 V 512" stroke="url(#gTrace)"/><path class="trace" data-c="cyan" d="M 316 375 L 240 451 H 200 L 176 475 V 512" stroke="url(#gTrace)"/><path class="trace" data-c="amber" d="M 344 375 L 420 451 H 460 L 484 475 V 512" stroke="#f59e0b"/></g>
+  <g id="pulses" fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"></g>
+  <g><circle class="node" cx="632.0" cy="267.0" r="4" fill="#b36bff"/><circle class="node" cx="548.0" cy="267.0" r="3.2" fill="#b36bff"/><circle class="node" cx="632.0" cy="332.0" r="4" fill="#b36bff"/><circle class="node" cx="632.0" cy="379.0" r="4" fill="#b36bff"/><circle class="node" cx="632.0" cy="222.0" r="4" fill="#b36bff"/><circle class="node" cx="545.0" cy="252.0" r="3.2" fill="#b36bff"/><circle class="node" cx="632.0" cy="396.0" r="4" fill="#fbbf24"/><circle class="node" cx="8.0" cy="267.0" r="4" fill="#00d2ff"/><circle class="node" cx="8.0" cy="332.0" r="4" fill="#00d2ff"/><circle class="node" cx="78.0" cy="332.0" r="3.2" fill="#00d2ff"/><circle class="node" cx="8.0" cy="379.0" r="4" fill="#00d2ff"/><circle class="node" cx="8.0" cy="222.0" r="4" fill="#00d2ff"/><circle class="node" cx="8.0" cy="396.0" r="4" fill="#00d2ff"/><circle class="node" cx="112.0" cy="370.0" r="3.2" fill="#00d2ff"/><circle class="node" cx="290.0" cy="30.0" r="4" fill="#00d2ff"/><circle class="node" cx="370.0" cy="24.0" r="4" fill="#b36bff"/><circle class="node" cx="330.0" cy="60.0" r="4" fill="#b36bff"/><circle class="node" cx="175.0" cy="60.0" r="4" fill="#00d2ff"/><circle class="node" cx="485.0" cy="60.0" r="4" fill="#fbbf24"/><circle class="node" cx="292.0" cy="512.0" r="4" fill="#00d2ff"/><circle class="node" cx="272.0" cy="470.0" r="3.2" fill="#00d2ff"/><circle class="node" cx="368.0" cy="512.0" r="4" fill="#b36bff"/><circle class="node" cx="330.0" cy="512.0" r="4" fill="#b36bff"/><circle class="node" cx="176.0" cy="512.0" r="4" fill="#00d2ff"/><circle class="node" cx="200.0" cy="451.0" r="3.2" fill="#00d2ff"/><circle class="node" cx="484.0" cy="512.0" r="4" fill="#fbbf24"/></g>
+
+  <g filter="url(#glowBig)" opacity=".55"><polygon points="330.0,207.5 535.0,310.0 330.0,412.5 125.0,310.0" fill="none" stroke="url(#gNeon)" stroke-width="5"/></g>
+  <polygon points="125.0,310.0 330.0,412.5 330.0,424.5 125.0,322.0" fill="#0a1226"/><polygon points="330.0,412.5 535.0,310.0 535.0,322.0 330.0,424.5" fill="#101a36"/><polyline points="125.0,322.0 330.0,424.5 535.0,322.0" fill="none" stroke="#00d2ff" stroke-width="2.2" stroke-linejoin="round"/><polygon points="330.0,207.5 535.0,310.0 330.0,412.5 125.0,310.0" fill="url(#gBoard)" stroke="url(#gNeon)" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="469.9,315.1 486.9,323.6 483.1,325.4 466.1,316.9" fill="#f0b64a"/><polygon points="459.1,320.5 476.1,329.0 472.3,330.9 455.3,322.4" fill="#f0b64a"/><polygon points="448.2,325.9 465.2,334.4 461.4,336.3 444.4,327.8" fill="#f0b64a"/><polygon points="437.4,331.3 454.4,339.8 450.6,341.7 433.6,333.2" fill="#f0b64a"/><polygon points="426.6,336.7 443.6,345.2 439.8,347.1 422.8,338.6" fill="#f0b64a"/><polygon points="415.7,342.1 432.7,350.6 428.9,352.5 411.9,344.0" fill="#f0b64a"/><polygon points="404.9,347.6 421.9,356.1 418.1,357.9 401.1,349.4" fill="#f0b64a"/><polygon points="394.1,353.0 411.1,361.5 407.3,363.4 390.3,354.9" fill="#f0b64a"/><polygon points="383.2,358.4 400.2,366.9 396.4,368.8 379.4,360.3" fill="#f0b64a"/><polygon points="372.4,363.8 389.4,372.3 385.6,374.2 368.6,365.7" fill="#f0b64a"/><polygon points="361.6,369.2 378.6,377.7 374.8,379.6 357.8,371.1" fill="#f0b64a"/><polygon points="350.7,374.6 367.7,383.1 363.9,385.0 346.9,376.5" fill="#f0b64a"/><polygon points="339.9,380.1 356.9,388.6 353.1,390.4 336.1,381.9" fill="#f0b64a"/><polygon points="323.9,242.1 306.9,233.6 303.1,235.4 320.1,243.9" fill="#f0b64a"/><polygon points="313.1,247.5 296.1,239.0 292.3,240.9 309.3,249.4" fill="#f0b64a"/><polygon points="302.2,252.9 285.2,244.4 281.4,246.3 298.4,254.8" fill="#f0b64a"/><polygon points="291.4,258.3 274.4,249.8 270.6,251.7 287.6,260.2" fill="#f0b64a"/><polygon points="280.6,263.7 263.6,255.2 259.8,257.1 276.8,265.6" fill="#f0b64a"/><polygon points="269.7,269.1 252.7,260.6 248.9,262.5 265.9,271.0" fill="#f0b64a"/><polygon points="258.9,274.6 241.9,266.1 238.1,267.9 255.1,276.4" fill="#f0b64a"/><polygon points="248.1,280.0 231.1,271.5 227.3,273.4 244.3,281.9" fill="#f0b64a"/><polygon points="237.2,285.4 220.2,276.9 216.4,278.8 233.4,287.3" fill="#f0b64a"/><polygon points="226.4,290.8 209.4,282.3 205.6,284.2 222.6,292.7" fill="#f0b64a"/><polygon points="215.6,296.2 198.6,287.7 194.8,289.6 211.8,298.1" fill="#f0b64a"/><polygon points="204.7,301.6 187.7,293.1 183.9,295.0 200.9,303.5" fill="#f0b64a"/><polygon points="193.9,307.1 176.9,298.6 173.1,300.4 190.1,308.9" fill="#f0b64a"/><polygon points="190.1,315.1 173.1,323.6 176.9,325.4 193.9,316.9" fill="#f0b64a"/><polygon points="200.9,320.5 183.9,329.0 187.7,330.9 204.7,322.4" fill="#f0b64a"/><polygon points="211.8,325.9 194.8,334.4 198.6,336.3 215.6,327.8" fill="#f0b64a"/><polygon points="222.6,331.3 205.6,339.8 209.4,341.7 226.4,333.2" fill="#f0b64a"/><polygon points="233.4,336.7 216.4,345.2 220.2,347.1 237.2,338.6" fill="#f0b64a"/><polygon points="244.3,342.1 227.3,350.6 231.1,352.5 248.1,344.0" fill="#f0b64a"/><polygon points="255.1,347.6 238.1,356.1 241.9,357.9 258.9,349.4" fill="#f0b64a"/><polygon points="265.9,353.0 248.9,361.5 252.7,363.4 269.7,354.9" fill="#f0b64a"/><polygon points="276.8,358.4 259.8,366.9 263.6,368.8 280.6,360.3" fill="#f0b64a"/><polygon points="287.6,363.8 270.6,372.3 274.4,374.2 291.4,365.7" fill="#f0b64a"/><polygon points="298.4,369.2 281.4,377.7 285.2,379.6 302.2,371.1" fill="#f0b64a"/><polygon points="309.3,374.6 292.3,383.1 296.1,385.0 313.1,376.5" fill="#f0b64a"/><polygon points="320.1,380.1 303.1,388.6 306.9,390.4 323.9,381.9" fill="#f0b64a"/><polygon points="336.1,242.1 353.1,233.6 356.9,235.4 339.9,243.9" fill="#f0b64a"/><polygon points="346.9,247.5 363.9,239.0 367.7,240.9 350.7,249.4" fill="#f0b64a"/><polygon points="357.8,252.9 374.8,244.4 378.6,246.3 361.6,254.8" fill="#f0b64a"/><polygon points="368.6,258.3 385.6,249.8 389.4,251.7 372.4,260.2" fill="#f0b64a"/><polygon points="379.4,263.7 396.4,255.2 400.2,257.1 383.2,265.6" fill="#f0b64a"/><polygon points="390.3,269.1 407.3,260.6 411.1,262.5 394.1,271.0" fill="#f0b64a"/><polygon points="401.1,274.6 418.1,266.1 421.9,267.9 404.9,276.4" fill="#f0b64a"/><polygon points="411.9,280.0 428.9,271.5 432.7,273.4 415.7,281.9" fill="#f0b64a"/><polygon points="422.8,285.4 439.8,276.9 443.6,278.8 426.6,287.3" fill="#f0b64a"/><polygon points="433.6,290.8 450.6,282.3 454.4,284.2 437.4,292.7" fill="#f0b64a"/><polygon points="444.4,296.2 461.4,287.7 465.2,289.6 448.2,298.1" fill="#f0b64a"/><polygon points="455.3,301.6 472.3,293.1 476.1,295.0 459.1,303.5" fill="#f0b64a"/><polygon points="466.1,307.1 483.1,298.6 486.9,300.4 469.9,308.9" fill="#f0b64a"/>
+  <polygon points="180.0,296.0 330.0,371.0 330.0,387.0 180.0,312.0" fill="#0c1430"/><polygon points="330.0,371.0 480.0,296.0 480.0,312.0 330.0,387.0" fill="#141c42"/><polyline points="180.0,312.0 330.0,387.0 480.0,312.0" fill="none" stroke="#7c5cff" stroke-width="2.2" stroke-linejoin="round"/><polygon points="330.0,221.0 480.0,296.0 330.0,371.0 180.0,296.0" fill="url(#gPkg)" stroke="url(#gNeon)" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="330.0,230.0 462.0,296.0 330.0,362.0 198.0,296.0" fill="none" stroke="#a855f7" stroke-width="1.2" opacity=".6"/>
+  <polygon points="230.0,284.0 330.0,334.0 330.0,346.0 230.0,296.0" fill="#101a3c"/><polygon points="330.0,334.0 430.0,284.0 430.0,296.0 330.0,346.0" fill="#1a2250"/><polyline points="230.0,296.0 330.0,346.0 430.0,296.0" fill="none" stroke="#f59e0b" stroke-width="2.2" stroke-linejoin="round"/><polygon points="330.0,234.0 430.0,284.0 330.0,334.0 230.0,284.0" fill="url(#gSpread)" stroke="#fbbf24" stroke-width="2" stroke-linejoin="round"/>
+  <g stroke="#5ad7ff" stroke-width=".8" opacity=".28"><line x1="338.7" y1="246.3" x2="254.7" y2="288.3"/><line x1="321.3" y1="246.3" x2="405.3" y2="288.3"/><line x1="355.3" y1="254.7" x2="271.3" y2="296.7"/><line x1="304.7" y1="254.7" x2="388.7" y2="296.7"/><line x1="372.0" y1="263.0" x2="288.0" y2="305.0"/><line x1="288.0" y1="263.0" x2="372.0" y2="305.0"/><line x1="388.7" y1="271.3" x2="304.7" y2="313.3"/><line x1="271.3" y1="271.3" x2="355.3" y2="313.3"/><line x1="405.3" y1="279.7" x2="321.3" y2="321.7"/><line x1="254.7" y1="279.7" x2="338.7" y2="321.7"/></g><polygon points="330.0,244.0 410.0,284.0 330.0,324.0 250.0,284.0" fill="none" stroke="#00d2ff" stroke-width="1.4" opacity=".75"/>
+  <g filter="url(#glow)"><polygon points="268.0,276.0 330.0,307.0 330.0,315.0 268.0,284.0" fill="#1b2f6e"/><polygon points="330.0,307.0 392.0,276.0 392.0,284.0 330.0,315.0" fill="#2a3a86"/><polyline points="268.0,284.0 330.0,315.0 392.0,284.0" fill="none" stroke="#00d2ff" stroke-width="2.2" stroke-linejoin="round"/><polygon points="330.0,245.0 392.0,276.0 330.0,307.0 268.0,276.0" fill="url(#gCore)" stroke="#8ff3ff" stroke-width="1.8" stroke-linejoin="round"/></g>
+  <g id="cells"></g>
+</svg>
+        </div>
+      </section>
+
+      <section class="how" id="how">
+        <div class="wrap">
+          <h2 class="title">إزاي تطلب</h2>
+          <ol class="step-list">
+            <li><i>1</i><b>اختار</b><span>ضيف المنتجات اللي عايزها للسلة.</span></li>
+            <li><i>2</i><b>راجع</b><span>افتح السلة وشوف الكميات والإجمالي.</span></li>
+            <li><i>3</i><b>ابعت</b><span>اضغط إتمام الطلب، وهيفتح واتساب برسالة جاهزة.</span></li>
+          </ol>
+        </div>
+      </section>
+    </div>
+
+    <!-- صفحة المنتجات -->
+    <div id="view-products" hidden>
+      <div class="wrap">
+        <section class="banner">
+          <svg class="banner-art art-r" viewBox="0 0 220 110" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M220 18h-90l-18 18H60"/><path d="M220 50h-60l-14 14h-70l-12 12"/><path d="M220 82h-110l-16 16H40"/></g><g fill="currentColor"><circle cx="60" cy="36" r="3.5"/><circle cx="76" cy="64" r="3.5"/><circle cx="40" cy="98" r="3.5"/></g></svg>
+          <svg class="banner-art art-l" viewBox="0 0 220 110" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M0 18h90l18 18h52"/><path d="M0 50h60l14 14h70l12 12"/><path d="M0 82h110l16 16h54"/></g><g fill="currentColor"><circle cx="160" cy="36" r="3.5"/><circle cx="144" cy="64" r="3.5"/><circle cx="180" cy="98" r="3.5"/></g></svg>
+          <h2>أقوى أجهزة الجيمنج وقطع الكمبيوتر في مصر</h2>
+          <p>اختر مواصفات جهازك أو تصفح المنتجات المتوفرة</p>
+        </section>
+
+        <div class="sortbar" role="group" aria-label="ترتيب المنتجات">
+          <span>تصنيف حسب:</span>
+          <button data-sort="sales" class="on">الأعلى مبيعاً</button>
+          <i aria-hidden="true"></i>
+          <button data-sort="price">السعر <em id="priceDir"></em></button>
+        </div>
+
+        <div class="grid" id="grid" aria-live="polite"></div>
+        <p class="empty" id="empty" hidden>مفيش منتجات بالاسم ده. جرّب كلمة تانية أو اختار قسم تاني.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="wrap footer-in">
+      <div>
+        <strong>Mo PC Store</strong>
+        <p>لاب توب وقطع كمبيوتر. الطلب والتأكيد على واتساب.</p>
+      </div>
+      <a class="btn btn-green" id="footerWa" href="#" target="_blank" rel="noopener">
+        <svg width="20" height="20" aria-hidden="true"><use href="#i-wa"/></svg> كلمنا على واتساب
+      </a>
+    </div>
+  </footer>
+
+  <!-- شريط واتساب العائم -->
+  <button class="wa-bar" id="waBar">
+    <span class="wa-ico"><svg width="26" height="26" aria-hidden="true"><use href="#i-wa"/></svg></span>
+    <span>راجع طلبك وابعت واتساب فوراً</span>
+    <span class="wa-arrow" aria-hidden="true">&larr;</span>
+  </button>
+
+  <!-- السلة -->
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="drawer" id="drawer" aria-label="سلة المشتريات" aria-hidden="true">
+    <div class="drawer-head">
+      <h2>سلتك</h2>
+      <button class="icon-btn" id="closeCart" aria-label="إغلاق السلة">
+        <svg viewBox="0 0 24 24" width="22" height="22"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+
+    <div class="drawer-body" id="cartItems"></div>
+
+    <div class="drawer-foot" id="cartFoot">
+      <label class="field">
+        <span>اسمك (اختياري)</span>
+        <input type="text" id="custName" autocomplete="name" placeholder="مثلاً: محمد أحمد">
+      </label>
+      <label class="field">
+        <span>العنوان أو المحافظة (اختياري)</span>
+        <input type="text" id="custAddr" autocomplete="street-address" placeholder="مثلاً: القاهرة، مدينة نصر">
+      </label>
+      <div class="total"><span>الإجمالي</span><b id="cartTotal">0</b></div>
+      <button class="btn btn-green btn-block" id="checkout">
+        <svg width="20" height="20" aria-hidden="true"><use href="#i-wa"/></svg> إتمام الطلب على واتساب
+      </button>
+      <button class="link-btn" id="clearCart">تفريغ السلة</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
