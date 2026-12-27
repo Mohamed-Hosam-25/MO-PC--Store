@@ -22,7 +22,7 @@ const CATEGORIES = [
    badge: شارة خضراء اختيارية فوق الصورة (مثل "RTX 4070").
    sales: رقم بيحدد ترتيب "الأعلى مبيعاً". */
 const PRODUCTS = [
-  { id: 1,  cat: "ram",     name: "رامات Corsair Vengeance 32GB DDR5",  price: 5200,  sales: 980, image: "images/ram.jpg",    badge: "", specs: [["السعة","32GB (2×16)"],["النوع","DDR5"],["السرعة","6000MHz"]] },
+  { id: 1,  cat: "ram",     name: "رامات Corsair Vengeance 32GB DDR5",  price: 5200,  sales: 980, image: "./images/ram.jpg",    badge: "", specs: [["السعة","32GB (2×16)"],["النوع","DDR5"],["السرعة","6000MHz"]] },
   { id: 2,  cat: "cpu",     name: "معالج AMD Ryzen 7 7800X3D",          price: 18500, sales: 940, image: "images/cpu.jpg",    badge: "", specs: [["الأنوية","8 / 16 خيط"],["السرعة","حتى 5.0GHz"],["السوكت","AM5"]] },
   { id: 3,  cat: "gpu",     name: "كارت شاشة NVIDIA RTX 4080 16GB",     price: 38900, sales: 900, image: "images/gpu.jpg",    badge: "", specs: [["الذاكرة","16GB GDDR6X"],["الناقل","PCIe 4.0"],["التبريد","3 مراوح"]] },
   { id: 4,  cat: "laptop",  name: "لابتوب جيمنج ASUS ROG Strix G16",    price: 45500, sales: 860, image: "images/laptop.jpg", badge: "RTX 4070", specs: [["المعالج","Core i9-13980HX"],["الكرت","RTX 4070 8GB"],["الرام","16GB DDR5"],["التخزين","1TB SSD"]] },
