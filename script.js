@@ -23,21 +23,21 @@ const CATEGORIES = [
    sales: رقم بيحدد ترتيب "الأعلى مبيعاً". */
 const PRODUCTS = [
   { id: 1,  cat: "ram",     name: "رامات Corsair Vengeance 32GB DDR5",  price: 5200,  sales: 980, image: "./images/ram.jpg",    badge: "", specs: [["السعة","32GB (2×16)"],["النوع","DDR5"],["السرعة","6000MHz"]] },
-  { id: 2,  cat: "cpu",     name: "معالج AMD Ryzen 7 7800X3D",          price: 18500, sales: 940, image: "images/cpu.jpg",    badge: "", specs: [["الأنوية","8 / 16 خيط"],["السرعة","حتى 5.0GHz"],["السوكت","AM5"]] },
-  { id: 3,  cat: "gpu",     name: "كارت شاشة NVIDIA RTX 4080 16GB",     price: 38900, sales: 900, image: "images/gpu.jpg",    badge: "", specs: [["الذاكرة","16GB GDDR6X"],["الناقل","PCIe 4.0"],["التبريد","3 مراوح"]] },
-  { id: 4,  cat: "laptop",  name: "لابتوب جيمنج ASUS ROG Strix G16",    price: 45500, sales: 860, image: "images/laptop.jpg", badge: "RTX 4070", specs: [["المعالج","Core i9-13980HX"],["الكرت","RTX 4070 8GB"],["الرام","16GB DDR5"],["التخزين","1TB SSD"]] },
-  { id: 5,  cat: "acc",     name: "ماذربورد ASUS ROG STRIX B650-E",     price: 14200, sales: 820, image: "images/motherboard.jpg", badge: "", specs: [["السوكت","AM5"],["الرام","DDR5"],["الحجم","ATX"]] },
-  { id: 6,  cat: "acc",     name: "كيس NZXT H7 Flow",                   price: 5400,  sales: 780, image: "images/case.jpg", badge: "", specs: [["الحجم","Mid Tower"],["اللون","أسود"],["المراوح","2 أمامية"]] },
-  { id: 7,  cat: "acc",     name: "مبرد مائي Corsair iCUE H150i 360mm", price: 8900,  sales: 740, image: "images/cooler.jpg", badge: "", specs: [["النوع","مبرد مائي AIO"],["الحجم","360mm"],["الإضاءة","RGB"]] },
-  { id: 8,  cat: "acc",     name: "كيبورد ميكانيكال Logitech G Pro X",  price: 4300,  sales: 700, image: "images/keyboard.jpg", badge: "", specs: [["السويتش","GX Blue"],["الحجم","TKL"],["الإضاءة","RGB"]] },
-  { id: 9,  cat: "laptop",  name: "لابتوب Lenovo LOQ 15 – RTX 4050",    price: 36900, sales: 660, image: "images/laptop-lenovo-loq.jpg", badge: "RTX 4050", specs: [["المعالج","Core i5-12450H"],["الكرت","RTX 4050 6GB"],["الرام","16GB DDR5"],["التخزين","512GB SSD"]] },
-  { id: 10, cat: "gpu",     name: "كارت شاشة MSI RTX 4060 Ventus 2X",   price: 17800, sales: 640, image: "images/gpu-rtx4060.jpg", badge: "", specs: [["الذاكرة","8GB GDDR6"],["الناقل","PCIe 4.0"],["التبريد","مروحتين"]] },
-  { id: 11, cat: "cpu",     name: "معالج Intel Core i5-12400F",         price: 5900,  sales: 620, image: "images/cpu-i5-12400f.jpg", badge: "", specs: [["الأنوية","6 / 12 خيط"],["السرعة","حتى 4.4GHz"],["السوكت","LGA1700"]] },
-  { id: 12, cat: "laptop",  name: "لابتوب HP 15 – Core i5",             price: 23500, sales: 600, image: "images/laptop-hp15.jpg", badge: "", specs: [["المعالج","Core i5-1235U"],["الرام","8GB DDR4"],["التخزين","512GB SSD"],["الشاشة",'15.6" FHD']] },
-  { id: 13, cat: "ram",     name: "رامات Kingston Fury 16GB DDR4 3200", price: 1650,  sales: 590, image: "images/ram-kingston.jpg", badge: "", specs: [["السعة","16GB (2×8)"],["النوع","DDR4"],["السرعة","3200MHz"]] },
-  { id: 14, cat: "storage", name: "هارد Samsung 980 NVMe SSD 1TB",      price: 3400,  sales: 560, image: "images/ssd-samsung-980.jpg", badge: "", specs: [["السعة","1TB"],["الواجهة","M.2 NVMe"],["القراءة","حتى 3500MB/s"]] },
-  { id: 15, cat: "storage", name: "هارد WD Blue 2TB",                   price: 2300,  sales: 540, image: "images/hdd-wd-blue.jpg", badge: "", specs: [["السعة","2TB"],["الواجهة","SATA III"],["السرعة","7200 RPM"]] },
-  { id: 16, cat: "acc",     name: "ماوس Logitech G102 للألعاب",         price: 750,   sales: 500, image: "images/mouse.jpg", badge: "", specs: [["الدقة","8000 DPI"],["التوصيل","USB سلكي"],["الإضاءة","RGB"]] }
+  { id: 2,  cat: "cpu",     name: "معالج AMD Ryzen 7 7800X3D",          price: 18500, sales: 940, image: "./images/cpu.jpg",    badge: "", specs: [["الأنوية","8 / 16 خيط"],["السرعة","حتى 5.0GHz"],["السوكت","AM5"]] },
+  { id: 3,  cat: "gpu",     name: "كارت شاشة NVIDIA RTX 4080 16GB",     price: 38900, sales: 900, image: "./images/gpu.jpg",    badge: "", specs: [["الذاكرة","16GB GDDR6X"],["الناقل","PCIe 4.0"],["التبريد","3 مراوح"]] },
+  { id: 4,  cat: "laptop",  name: "لابتوب جيمنج ASUS ROG Strix G16",    price: 45500, sales: 860, image: "./images/laptop.jpg", badge: "RTX 4070", specs: [["المعالج","Core i9-13980HX"],["الكرت","RTX 4070 8GB"],["الرام","16GB DDR5"],["التخزين","1TB SSD"]] },
+  { id: 5,  cat: "acc",     name: "ماذربورد ASUS ROG STRIX B650-E",     price: 14200, sales: 820, image: "./images/motherboard.jpg", badge: "", specs: [["السوكت","AM5"],["الرام","DDR5"],["الحجم","ATX"]] },
+  { id: 6,  cat: "acc",     name: "كيس NZXT H7 Flow",                   price: 5400,  sales: 780, image: "./images/case.jpg", badge: "", specs: [["الحجم","Mid Tower"],["اللون","أسود"],["المراوح","2 أمامية"]] },
+  { id: 7,  cat: "acc",     name: "مبرد مائي Corsair iCUE H150i 360mm", price: 8900,  sales: 740, image: "./images/cooler.jpg", badge: "", specs: [["النوع","مبرد مائي AIO"],["الحجم","360mm"],["الإضاءة","RGB"]] },
+  { id: 8,  cat: "acc",     name: "كيبورد ميكانيكال Logitech G Pro X",  price: 4300,  sales: 700, image: "./images/keyboard.jpg", badge: "", specs: [["السويتش","GX Blue"],["الحجم","TKL"],["الإضاءة","RGB"]] },
+  { id: 9,  cat: "laptop",  name: "لابتوب Lenovo LOQ 15 – RTX 4050",    price: 36900, sales: 660, image: "./images/laptop-lenovo-loq.jpg", badge: "RTX 4050", specs: [["المعالج","Core i5-12450H"],["الكرت","RTX 4050 6GB"],["الرام","16GB DDR5"],["التخزين","512GB SSD"]] },
+  { id: 10, cat: "gpu",     name: "كارت شاشة MSI RTX 4060 Ventus 2X",   price: 17800, sales: 640, image: "./images/gpu-rtx4060.jpg", badge: "", specs: [["الذاكرة","8GB GDDR6"],["الناقل","PCIe 4.0"],["التبريد","مروحتين"]] },
+  { id: 11, cat: "cpu",     name: "معالج Intel Core i5-12400F",         price: 5900,  sales: 620, image: "./images/cpu-i5-12400f.jpg", badge: "", specs: [["الأنوية","6 / 12 خيط"],["السرعة","حتى 4.4GHz"],["السوكت","LGA1700"]] },
+  { id: 12, cat: "laptop",  name: "لابتوب HP 15 – Core i5",             price: 23500, sales: 600, image: "./images/laptop-hp15.jpg", badge: "", specs: [["المعالج","Core i5-1235U"],["الرام","8GB DDR4"],["التخزين","512GB SSD"],["الشاشة",'15.6" FHD']] },
+  { id: 13, cat: "ram",     name: "رامات Kingston Fury 16GB DDR4 3200", price: 1650,  sales: 590, image: "./images/ram-kingston.jpg", badge: "", specs: [["السعة","16GB (2×8)"],["النوع","DDR4"],["السرعة","3200MHz"]] },
+  { id: 14, cat: "storage", name: "هارد Samsung 980 NVMe SSD 1TB",      price: 3400,  sales: 560, image: "./images/ssd-samsung-980.jpg", badge: "", specs: [["السعة","1TB"],["الواجهة","M.2 NVMe"],["القراءة","حتى 3500MB/s"]] },
+  { id: 15, cat: "storage", name: "هارد WD Blue 2TB",                   price: 2300,  sales: 540, image: "./images/hdd-wd-blue.jpg", badge: "", specs: [["السعة","2TB"],["الواجهة","SATA III"],["السرعة","7200 RPM"]] },
+  { id: 16, cat: "acc",     name: "ماوس Logitech G102 للألعاب",         price: 750,   sales: 500, image: "./images/mouse.jpg", badge: "", specs: [["الدقة","8000 DPI"],["التوصيل","USB سلكي"],["الإضاءة","RGB"]] }
 ];
 
 /* ============================================================
